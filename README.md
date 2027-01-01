@@ -1,2 +1,13 @@
 # 91ly-dalian-travel-guide
-Dalian departures travel &amp; visa notes for new.91ly.cn
+
+大连出发的签证与出境游资料索引（静态页，持续更新）。
+
+- 在线页：https://wangziming523-ui.github.io/91ly-dalian-travel-guide/
+- 主站：https://new.91ly.cn/ （长版攻略、逐日行程、签证资料）
+- 老站：https://www.91ly.cn/ （大连起止线路报价与团期）
+
+维护：中青智慧文旅大连（辽宁省中国青年旅行社有限公司大连分公司）
+电话：13841124431、13840984095
+地址：大连市中山区远大大厦 B 座 2302
+
+内容口径：价格与受理时间会变，均以受理方当日口径为准；本仓库仅整理公开资料与官方入口，不代收材料。
