@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wangziming523-ui.github.io/91ly-dalian-travel-guide/sitemap.xml
